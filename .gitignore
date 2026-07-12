@@ -1,0 +1,32 @@
+# Xcode
+*.xcuserstate
+*.xcuserdatad/
+*.xccheckout
+*.xcscmblueprint
+xcuserdata/
+DerivedData/
+.build/
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+
+# CocoaPods (if used later)
+Pods/
+
+# macOS
+.DS_Store
+
+# Simulator / build products
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Audio test files — never commit sample recordings
+*.m4a
+*.caf
+*.wav
+
+# Environment/secrets (none currently, but good practice)
+*.xcconfig.local
